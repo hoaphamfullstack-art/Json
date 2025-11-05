@@ -1,0 +1,66 @@
+[{
+        "id": 1,
+        "image": "./image/bicycle_1.png",
+        "name": "Orient Vita Pro 28",
+        "price": "284.00",
+        "inventory": 4,
+        "sale": "15% OFF",
+        "productCode": "K203"
+
+    },
+    {
+        "id": 2,
+        "image": "./image/bicycle_2.png",
+        "name": "Orient 5-400 26",
+        "price": "198.00",
+        "inventory": 14,
+        "sale": "20% OFF",
+        "productCode": "K433"
+
+    },
+    {
+        "id": 3,
+        "image": "./image/bicycle_3.png",
+        "name": "Orient AAAAAA 26",
+        "price": "258.00",
+        "inventory": 64,
+        "sale": "18% OFF",
+        "productCode": "K403"
+
+    },
+    {
+        "id": 4,
+        "image": "./image/bycicle_4.png",
+        "name": "Orient BBBBBBB 28",
+        "price": "284.00",
+        "inventory": 4,
+        "sale": "30% OFF",
+        "productCode": "K203"
+
+    },
+    {
+        "id": 5,
+        "image": "./image/bycide_5.png",
+        "name": "Orient CCCCCCCC 26",
+        "price": "198.00",
+        "inventory": 14,
+        "sale": "10% OFF",
+        "productCode": "K433"
+
+    },
+    {
+        "id": 6,
+        "image": "./image/bycide_6.png",
+        "name": "Orient DDDDDDDD 26",
+        "price": "258.00",
+        "inventory": 64,
+        "sale": "29% OFF",
+        "productCode": "K403"
+
+    }
+
+
+
+
+
+]
